@@ -1,0 +1,10 @@
+# Zeilenenden im Repository immer LF, im Arbeitsverzeichnis nach Plattform.
+# Wichtig, weil die Layouts zwischen Windows-VS-Code und der Cloud wandern.
+* text=auto eol=lf
+
+*.typ    text
+*.json   text
+*.md     text
+*.pdf    binary
+*.ttf    binary
+*.otf    binary

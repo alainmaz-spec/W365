@@ -1,0 +1,12 @@
+%DEFINITION:Hauptschulzeugnis
+%TYPST
+%REPORT_FIELD:Note;mark;fullMarks;inputForced
+%
+% Hauptschulzeugnis (Abgangszeugnis) Engstingen als Typst-Layout. Das Feld
+% ist unveraendert aus der LaTeX-Definition "Hauptschulzeugnis Engstingen"
+% uebernommen; nur der Druckweg wechselt von LaTeX auf Typst.
+%
+% Dieses Layout ist nur strukturgebend (%TYPST, kein LaTeX-Body): nach dem
+% Import den Typst-Code aus "Hauptschulzeugnis Engstingen.typ" in der
+% Zeugnis-Uebersicht im Reiter "Layout" einfuegen. Gedruckt wird dann ueber
+% die Typst-Pipeline (json(sys.inputs.ifile), Datenmodell TypstReportData).

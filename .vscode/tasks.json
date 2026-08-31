@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Typst: aktuelles Layout kompilieren",
+      "type": "shell",
+      "command": "typst",
+      "args": [
+        "compile",
+        "--input", "ifile=beispieldaten.json",
+        "${file}",
+        "${fileDirname}/${fileBasenameNoExtension}.pdf"
+      ],
+      "options": { "cwd": "${fileDirname}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Typst: watch (kompiliert bei jedem Speichern)",
+      "type": "shell",
+      "command": "typst",
+      "args": [
+        "watch",
+        "--input", "ifile=beispieldaten.json",
+        "${file}",
+        "${fileDirname}/${fileBasenameNoExtension}.pdf"
+      ],
+      "options": { "cwd": "${fileDirname}" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Typst: mit anderen Testdaten kompilieren",
+      "type": "shell",
+      "command": "typst",
+      "args": [
+        "compile",
+        "--input", "ifile=${input:testdatei}",
+        "${file}",
+        "${fileDirname}/${fileBasenameNoExtension}.pdf"
+      ],
+      "options": { "cwd": "${fileDirname}" },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "testdatei",
+      "type": "promptString",
+      "description": "JSON-Datei mit den Testdaten (relativ zum Layout)",
+      "default": "beispieldaten.json"
+    }
+  ]
+}

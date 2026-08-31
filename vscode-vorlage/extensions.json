@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "myriad-dreamin.tinymist"
+  ],
+  "unwantedRecommendations": [
+    "nvarner.typst-lsp",
+    "mgt19937.typst-preview"
+  ]
+}

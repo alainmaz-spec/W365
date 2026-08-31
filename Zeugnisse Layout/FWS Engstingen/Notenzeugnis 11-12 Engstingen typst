@@ -1,0 +1,14 @@
+%DEFINITION:Notenzeugnis
+%TYPST
+%REPORT_FIELD:Note;mark;halfMarks;inputForced
+%LEVELS:11;12
+%HAS_GUARDS
+%
+% Notenzeugnis 11-12 Engstingen als Typst-Layout. Felder und Klassenstufen
+% sind unveraendert aus der LaTeX-Definition "Notenzeugnis 11-12 Engstingen"
+% uebernommen; nur der Druckweg wechselt von LaTeX auf Typst.
+%
+% Dieses Layout ist nur strukturgebend (%TYPST, kein LaTeX-Body): nach dem
+% Import den Typst-Code aus "Notenzeugnis 11-12 Engstingen.typ" in der
+% Zeugnis-Uebersicht im Reiter "Layout" einfuegen. Gedruckt wird dann ueber
+% die Typst-Pipeline (json(sys.inputs.ifile), Datenmodell TypstReportData).

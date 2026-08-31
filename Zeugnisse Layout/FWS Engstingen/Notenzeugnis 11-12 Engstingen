@@ -1,0 +1,113 @@
+%DEFINITION:Notenzeugnis
+%REPORT_FIELD:Note;mark;halfMarks;inputForced
+%LEVELS:11;12
+%HAS_GUARDS
+
+\documentclass[ngerman,12pt,twoside,a4paper]{extarticle}
+\usepackage[a4paper,inner=2.7cm,outer=2.5cm,top=5.4cm,bottom=3.5cm,twoside]{geometry}
+\usepackage[ngerman]{babel}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{lipsum}
+\usepackage{tabto}
+\usepackage{multicol}
+\usepackage{pdfpages}
+%\usepackage[scaled]{helvet}
+\usepackage{csquotes}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+\setlength\columnsep{2.5cm}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\MakeOuterQuote{"}
+
+\setlength{\parindent}{0cm}
+
+\renewcommand{\baselinestretch}{1.8} 
+
+\begin{document}
+
+<#list klasse as schueler>
+
+\pagestyle{fancy}
+
+\lhead{}
+	
+\chead{}
+	
+\rhead{}
+	
+\lfoot{\begin{scriptsize}${schule.name} \textbar{ } ${schule.strasse}, ${schule.plz} ${schule.ort}  \textbar{ } Die  ${schule.name} ist staatlich genehmigt und arbeitet nach dem Lehrplan der Freien Waldorfschulen in einem durchgehenden Unterrichtsgang von zwölf Jahren.
+\end{scriptsize}}
+	
+\rfoot{}
+	
+\renewcommand{\headrulewidth}{0pt}
+	
+\renewcommand{\footrulewidth}{0pt}
+	
+\cfoot{}
+
+%-----------------------------------------------
+% TITLE
+%-----------------------------------------------
+
+\begin{Huge}Notenzeugnis\end{Huge}
+	
+für die ${klassenstufe}. Klasse
+	
+\vspace{2cm}
+	
+{\Large ${schueler.vorname} ${schueler.nachname}}
+	
+Geboren am ${schueler.geburtsdatum} in ${schueler.geburtsort}
+	
+\vspace{5mm}
+
+%-----------------------------------------------
+% MARKS
+%-----------------------------------------------
+	
+Für ${schueler.weiblich?string("ihre", "seine")} Leistungen erhält ${schueler.vorname} das folgende Zeugnis:
+	
+\vspace{5mm}
+	
+\begin{multicols}{2}
+	
+<#list schueler.fachzeugnisse as fachzeugnis>
+<#if fachzeugnis.felder[0]??>
+${fachzeugnis.ueberschrift}{\textcolor{gray}\dotfill}\textbf{ ${fachzeugnis.felder[0].kurznote}}
+</#if>
+
+</#list>
+	
+\end{multicols}
+	
+\vspace*{\fill}	
+
+%-----------------------------------------------
+% SIGNATURES
+%-----------------------------------------------
+		
+${schule.ort}, den ${datum}
+	
+\vspace{0.5cm}
+	
+\setlength{\tabcolsep}{0pt}
+	
+\begin{tabular}{p{7cm} p{1.4cm} p{7cm}}
+	
+\hrulefill & & \hrulefill\\
+		
+Für die Klassenbetreuung & & Für die Schulleitung 
+		
+\end{tabular}
+	
+\pagebreak
+
+</#list>
+
+\end{document}

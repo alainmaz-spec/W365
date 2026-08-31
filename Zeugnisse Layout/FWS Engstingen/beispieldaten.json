@@ -1,0 +1,424 @@
+{
+  "school" : {
+    "name" : "Freie Waldorfschule Musterstadt",
+    "street" : "Schulstraße 1",
+    "zip" : "76543",
+    "city" : "Musterstadt",
+    "type" : "Freie Waldorfschule"
+  },
+  "schoolyear" : "2026/2027",
+  "level" : 4,
+  "gradeLetter" : "a",
+  "date" : "23.07.2027",
+  "longDate" : "23. Juli 2027",
+  "globals" : {
+    "Schulleitung" : "Sabine Sonnenschein",
+    "Zeugniskonferenz" : "17.07.2027"
+  },
+  "hasLogo" : false,
+  "student" : {
+    "firstname" : "Mia",
+    "lastname" : "Muster",
+    "name" : "Mia Muster",
+    "female" : true,
+    "birthday" : "12.03.2017",
+    "birthplace" : "Musterstadt",
+    "street" : "Auenweg 7",
+    "zip" : "76543",
+    "city" : "Musterstadt",
+    "nationality" : "deutsch",
+    "entry" : "01.09.2023",
+    "groupShortcut" : "4a",
+    "fields" : [
+      {
+        "name" : "Zeugnisspruch",
+        "key" : "ZEUGNISSPRUCH",
+        "text" : "Wer vom Ziel nicht weiß,\nkann den Weg nicht haben,\nwird im selben Kreis\nall sein Leben traben;\nkommt am Ende hin,\nwo er hergerückt,\nhat der Menge Sinn\nnur noch mehr zerstückt.\n\nWer vom Ziel nichts kennt,\nkann's doch heut erfahren;\nwenn es ihn nur brennt\nnach dem Göttlich-Wahren;\nwenn in Eitelkeit\ner nicht ganz versunken\nund vom Wein der Zeit\nnicht bis oben trunken.",
+        "pretext" : "",
+        "mainText" : "Wer vom Ziel nicht weiß,\nkann den Weg nicht haben,\nwird im selben Kreis\nall sein Leben traben;\nkommt am Ende hin,\nwo er hergerückt,\nhat der Menge Sinn\nnur noch mehr zerstückt.\n\nWer vom Ziel nichts kennt,\nkann's doch heut erfahren;\nwenn es ihn nur brennt\nnach dem Göttlich-Wahren;\nwenn in Eitelkeit\ner nicht ganz versunken\nund vom Wein der Zeit\nnicht bis oben trunken.",
+        "hasMark" : false,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : null,
+        "title" : "Wer vom Ziel nicht weiß",
+        "poem" : "Wer vom Ziel nicht weiß,\nkann den Weg nicht haben,\nwird im selben Kreis\nall sein Leben traben;\nkommt am Ende hin,\nwo er hergerückt,\nhat der Menge Sinn\nnur noch mehr zerstückt.\n\nWer vom Ziel nichts kennt,\nkann's doch heut erfahren;\nwenn es ihn nur brennt\nnach dem Göttlich-Wahren;\nwenn in Eitelkeit\ner nicht ganz versunken\nund vom Wein der Zeit\nnicht bis oben trunken.",
+        "author" : "Christian Morgenstern"
+      },
+      {
+        "name" : "Allgemeiner Teil",
+        "key" : "ALLGEMEINER_TEIL",
+        "text" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+        "pretext" : "",
+        "mainText" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+        "hasMark" : false,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : null,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      {
+        "name" : "Fehltage",
+        "key" : "FEHLTAGE",
+        "text" : "3",
+        "pretext" : "",
+        "mainText" : "3",
+        "hasMark" : true,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : 3,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      {
+        "name" : "Fehlstunden",
+        "key" : "FEHLSTUNDEN",
+        "text" : "3",
+        "pretext" : "",
+        "mainText" : "3",
+        "hasMark" : true,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : 3,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      {
+        "name" : "Kopfnote",
+        "key" : "KOPFNOTE",
+        "text" : "",
+        "pretext" : "",
+        "mainText" : "",
+        "hasMark" : true,
+        "mark" : "2",
+        "markLong" : "gut",
+        "markNumber" : 2.0,
+        "number" : null,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      }
+    ],
+    "courses" : [
+      {
+        "heading" : "Deutsch",
+        "signature" : "Lena Lehrmann",
+        "subject" : "Deutsch",
+        "subjectShortcut" : "De",
+        "categories" : [ ],
+        "teachers" : [
+          {
+            "firstname" : "Lena",
+            "lastname" : "Lehrmann",
+            "fullname" : "Lena Lehrmann"
+          }
+        ],
+        "fields" : [
+          {
+            "name" : "Zeugnistext",
+            "key" : "ZEUGNISTEXT",
+            "text" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+            "pretext" : "",
+            "mainText" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+            "hasMark" : false,
+            "mark" : "",
+            "markLong" : "",
+            "markNumber" : null,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          },
+          {
+            "name" : "Note",
+            "key" : "NOTE",
+            "text" : "",
+            "pretext" : "",
+            "mainText" : "",
+            "hasMark" : true,
+            "mark" : "2",
+            "markLong" : "gut",
+            "markNumber" : 2.0,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          }
+        ],
+        "fieldsByKey" : {
+          "NOTE" : {
+            "name" : "Note",
+            "key" : "NOTE",
+            "text" : "",
+            "pretext" : "",
+            "mainText" : "",
+            "hasMark" : true,
+            "mark" : "2",
+            "markLong" : "gut",
+            "markNumber" : 2.0,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          },
+          "ZEUGNISTEXT" : {
+            "name" : "Zeugnistext",
+            "key" : "ZEUGNISTEXT",
+            "text" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+            "pretext" : "",
+            "mainText" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+            "hasMark" : false,
+            "mark" : "",
+            "markLong" : "",
+            "markNumber" : null,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          }
+        }
+      },
+      {
+        "heading" : "Mathematik",
+        "signature" : "Martin Zahlmann",
+        "subject" : "Mathematik",
+        "subjectShortcut" : "Ma",
+        "categories" : [ ],
+        "teachers" : [
+          {
+            "firstname" : "Martin",
+            "lastname" : "Zahlmann",
+            "fullname" : "Martin Zahlmann"
+          }
+        ],
+        "fields" : [
+          {
+            "name" : "Zeugnistext",
+            "key" : "ZEUGNISTEXT",
+            "text" : "Im Rechnen arbeitete Mia zuverlässig und ausdauernd. Die schriftlichen Rechenverfahren beherrscht sie sicher, auch bei größeren Zahlen.\n\nBeim Kopfrechnen fand sie zunehmend eigene Lösungswege und half ihren Mitschülern gern weiter.",
+            "pretext" : "",
+            "mainText" : "Im Rechnen arbeitete Mia zuverlässig und ausdauernd. Die schriftlichen Rechenverfahren beherrscht sie sicher, auch bei größeren Zahlen.\n\nBeim Kopfrechnen fand sie zunehmend eigene Lösungswege und half ihren Mitschülern gern weiter.",
+            "hasMark" : false,
+            "mark" : "",
+            "markLong" : "",
+            "markNumber" : null,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          },
+          {
+            "name" : "Note",
+            "key" : "NOTE",
+            "text" : "",
+            "pretext" : "",
+            "mainText" : "",
+            "hasMark" : true,
+            "mark" : "2",
+            "markLong" : "gut",
+            "markNumber" : 2.0,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          }
+        ],
+        "fieldsByKey" : {
+          "NOTE" : {
+            "name" : "Note",
+            "key" : "NOTE",
+            "text" : "",
+            "pretext" : "",
+            "mainText" : "",
+            "hasMark" : true,
+            "mark" : "2",
+            "markLong" : "gut",
+            "markNumber" : 2.0,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          },
+          "ZEUGNISTEXT" : {
+            "name" : "Zeugnistext",
+            "key" : "ZEUGNISTEXT",
+            "text" : "Im Rechnen arbeitete Mia zuverlässig und ausdauernd. Die schriftlichen Rechenverfahren beherrscht sie sicher, auch bei größeren Zahlen.\n\nBeim Kopfrechnen fand sie zunehmend eigene Lösungswege und half ihren Mitschülern gern weiter.",
+            "pretext" : "",
+            "mainText" : "Im Rechnen arbeitete Mia zuverlässig und ausdauernd. Die schriftlichen Rechenverfahren beherrscht sie sicher, auch bei größeren Zahlen.\n\nBeim Kopfrechnen fand sie zunehmend eigene Lösungswege und half ihren Mitschülern gern weiter.",
+            "hasMark" : false,
+            "mark" : "",
+            "markLong" : "",
+            "markNumber" : null,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          }
+        }
+      },
+      {
+        "heading" : "Musik",
+        "signature" : "Nora Notenberg",
+        "subject" : "Musik",
+        "subjectShortcut" : "Mu",
+        "categories" : [ ],
+        "teachers" : [
+          {
+            "firstname" : "Nora",
+            "lastname" : "Notenberg",
+            "fullname" : "Nora Notenberg"
+          }
+        ],
+        "fields" : [
+          {
+            "name" : "Zeugnistext",
+            "key" : "ZEUGNISTEXT",
+            "text" : "Mia sang im Chor mit heller, klarer Stimme und hörte aufmerksam auf die anderen Stimmen. Auf der Flöte spielte sie die geübten Stücke sauber und rhythmisch sicher.",
+            "pretext" : "",
+            "mainText" : "Mia sang im Chor mit heller, klarer Stimme und hörte aufmerksam auf die anderen Stimmen. Auf der Flöte spielte sie die geübten Stücke sauber und rhythmisch sicher.",
+            "hasMark" : false,
+            "mark" : "",
+            "markLong" : "",
+            "markNumber" : null,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          },
+          {
+            "name" : "Note",
+            "key" : "NOTE",
+            "text" : "",
+            "pretext" : "",
+            "mainText" : "",
+            "hasMark" : true,
+            "mark" : "2",
+            "markLong" : "gut",
+            "markNumber" : 2.0,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          }
+        ],
+        "fieldsByKey" : {
+          "NOTE" : {
+            "name" : "Note",
+            "key" : "NOTE",
+            "text" : "",
+            "pretext" : "",
+            "mainText" : "",
+            "hasMark" : true,
+            "mark" : "2",
+            "markLong" : "gut",
+            "markNumber" : 2.0,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          },
+          "ZEUGNISTEXT" : {
+            "name" : "Zeugnistext",
+            "key" : "ZEUGNISTEXT",
+            "text" : "Mia sang im Chor mit heller, klarer Stimme und hörte aufmerksam auf die anderen Stimmen. Auf der Flöte spielte sie die geübten Stücke sauber und rhythmisch sicher.",
+            "pretext" : "",
+            "mainText" : "Mia sang im Chor mit heller, klarer Stimme und hörte aufmerksam auf die anderen Stimmen. Auf der Flöte spielte sie die geübten Stücke sauber und rhythmisch sicher.",
+            "hasMark" : false,
+            "mark" : "",
+            "markLong" : "",
+            "markNumber" : null,
+            "number" : null,
+            "title" : "",
+            "poem" : "",
+            "author" : ""
+          }
+        }
+      }
+    ],
+    "fieldsByKey" : {
+      "ALLGEMEINER_TEIL" : {
+        "name" : "Allgemeiner Teil",
+        "key" : "ALLGEMEINER_TEIL",
+        "text" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+        "pretext" : "",
+        "mainText" : "Mia hat sich im Deutschunterricht mit großer Freude den Erzählungen und Gedichten zugewandt. Ihre Aufsätze zeigen einen wachsenden Wortschatz und ein feines Gespür für Sprache.\n\nBeim Vorlesen trug sie sicher und lebendig vor. Die Rechtschreibung übte sie geduldig und mit gutem Erfolg.",
+        "hasMark" : false,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : null,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      "FEHLSTUNDEN" : {
+        "name" : "Fehlstunden",
+        "key" : "FEHLSTUNDEN",
+        "text" : "3",
+        "pretext" : "",
+        "mainText" : "3",
+        "hasMark" : true,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : 3,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      "FEHLTAGE" : {
+        "name" : "Fehltage",
+        "key" : "FEHLTAGE",
+        "text" : "3",
+        "pretext" : "",
+        "mainText" : "3",
+        "hasMark" : true,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : 3,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      "KOPFNOTE" : {
+        "name" : "Kopfnote",
+        "key" : "KOPFNOTE",
+        "text" : "",
+        "pretext" : "",
+        "mainText" : "",
+        "hasMark" : true,
+        "mark" : "2",
+        "markLong" : "gut",
+        "markNumber" : 2.0,
+        "number" : null,
+        "title" : "",
+        "poem" : "",
+        "author" : ""
+      },
+      "ZEUGNISSPRUCH" : {
+        "name" : "Zeugnisspruch",
+        "key" : "ZEUGNISSPRUCH",
+        "text" : "Wer vom Ziel nicht weiß,\nkann den Weg nicht haben,\nwird im selben Kreis\nall sein Leben traben;\nkommt am Ende hin,\nwo er hergerückt,\nhat der Menge Sinn\nnur noch mehr zerstückt.\n\nWer vom Ziel nichts kennt,\nkann's doch heut erfahren;\nwenn es ihn nur brennt\nnach dem Göttlich-Wahren;\nwenn in Eitelkeit\ner nicht ganz versunken\nund vom Wein der Zeit\nnicht bis oben trunken.",
+        "pretext" : "",
+        "mainText" : "Wer vom Ziel nicht weiß,\nkann den Weg nicht haben,\nwird im selben Kreis\nall sein Leben traben;\nkommt am Ende hin,\nwo er hergerückt,\nhat der Menge Sinn\nnur noch mehr zerstückt.\n\nWer vom Ziel nichts kennt,\nkann's doch heut erfahren;\nwenn es ihn nur brennt\nnach dem Göttlich-Wahren;\nwenn in Eitelkeit\ner nicht ganz versunken\nund vom Wein der Zeit\nnicht bis oben trunken.",
+        "hasMark" : false,
+        "mark" : "",
+        "markLong" : "",
+        "markNumber" : null,
+        "number" : null,
+        "title" : "Wer vom Ziel nicht weiß",
+        "poem" : "Wer vom Ziel nicht weiß,\nkann den Weg nicht haben,\nwird im selben Kreis\nall sein Leben traben;\nkommt am Ende hin,\nwo er hergerückt,\nhat der Menge Sinn\nnur noch mehr zerstückt.\n\nWer vom Ziel nichts kennt,\nkann's doch heut erfahren;\nwenn es ihn nur brennt\nnach dem Göttlich-Wahren;\nwenn in Eitelkeit\ner nicht ganz versunken\nund vom Wein der Zeit\nnicht bis oben trunken.",
+        "author" : "Christian Morgenstern"
+      }
+    }
+  },
+  "printFont" : "Nunito"
+}

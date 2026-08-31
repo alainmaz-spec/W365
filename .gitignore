@@ -1,0 +1,16 @@
+# Erzeugte PDFs — entstehen jederzeit neu aus den Layouts
+*.pdf
+
+# Ausnahme: bewusst abgelegte Referenz-PDFs
+!referenz/*.pdf
+
+# Windows / OneDrive
+desktop.ini
+Thumbs.db
+ehthumbs.db
+~$*
+
+# Editor
+*.swp
+*~
+.DS_Store

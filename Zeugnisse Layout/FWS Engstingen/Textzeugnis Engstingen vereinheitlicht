@@ -1,0 +1,19 @@
+%PROCESS:Textzeugnis
+%DEFINITION:Textzeugnis
+%TYPST
+%REPORT_FIELD:Zeugnistext;text;inputForced;studentNameNeeded;usePretext
+%STUDENT_FIELD:Zeugnisspruch Titel;text;singleLined;STUDENTS:1,2,3,4,5,6,7
+%STUDENT_FIELD:Zeugnisspruchtext;text;STUDENTS:1,2,3,4,5,6,7
+%STUDENT_FIELD:Zeugnisspruch-Autor;text;singleLined;STUDENTS:1,2,3,4,5,6,7
+%STUDENT_FIELD:Fehltage;number
+%
+% Vereinheitlichtes Textzeugnis: ersetzt die zwei Definitionen von
+% "Textzeugnis OS und US Engstingen" durch EINE Definition mit konditionalen
+% Feldern (Muster "Textzeugnis SHA vereinheitlicht"). Die Spruch-Felder sind
+% auf die Klassen 1-7 beschraenkt; die Spruch-Seite erscheint im Druck nur,
+% wenn der Zeugnisspruchtext gefuellt ist.
+%
+% Dieses Layout ist nur strukturgebend (%TYPST, kein LaTeX-Body): nach dem
+% Import den Typst-Code aus "Textzeugnis Engstingen.typ" in der
+% Zeugnis-Uebersicht im Reiter "Layout" einfuegen. Gedruckt wird dann ueber
+% die Typst-Pipeline (json(sys.inputs.ifile), Datenmodell TypstReportData).

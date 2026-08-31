@@ -1,0 +1,132 @@
+%DEFINITION:Hauptschulzeugnis
+%REPORT_FIELD:Note;mark;fullMarks;inputForced
+
+\documentclass[ngerman,12pt,twoside,a4paper]{extarticle}
+\usepackage[a4paper,inner=2cm,outer=2cm,top=1cm,bottom=3cm,twoside]{geometry}
+\usepackage{fancyhdr}
+\usepackage[ngerman]{babel}
+\usepackage{lastpage}
+\usepackage{lipsum}
+\usepackage{tabto}
+\usepackage{pdfpages}
+\usepackage{csquotes}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{setspace}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\MakeOuterQuote{"}
+
+\setlength{\parindent}{0cm}
+
+\renewcommand{\baselinestretch}{1.6}
+
+%-----------------------
+% TITLE
+%-----------------------
+
+\begin{document}
+
+<#list klasse as schueler>
+
+\fancypagestyle{plain}{%
+		\fancyhf{}% clear all header and footer fields
+		\fancyfoot[C]{\phantom{I}\newline\footnotesize ${schule.name} \textbar{ } ${schule.strasse}  \textbar{ } ${schule.plz} ${schule.ort}}
+		\renewcommand{\headrulewidth}{0pt}%
+		\renewcommand{\footrulewidth}{0.4pt}%
+}
+
+\pagestyle{fancy}
+
+\lhead{\footnotesize Abgangszeugnis für ${schueler.vorname} ${schueler.nachname}
+
+\linebreak\phantom{I}}
+
+\chead{}
+
+\rhead{}
+
+\cfoot{\phantom{I}\newline\footnotesize  ${schule.name} \textbar{ } ${schule.strasse}  \textbar{ }${schule.plz} ${schule.ort}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\thispagestyle{plain}
+
+\vspace*{1cm}
+
+\begin{center}
+
+\begin{Large}\textbf{Abgangszeugnis}\end{Large}
+
+\end{center}
+
+\setlength{\fboxsep}{4mm}
+\setlength{\fboxrule}{0.5mm}
+\noindent\fbox{%
+
+\parbox{0.95\textwidth}{%
+
+für \hspace{2cm} ${schueler.vorname} ${schueler.nachname}
+
+Geboren am ${schueler.geburtsdatum}  in ${schueler.geburtsort}
+
+besuchte die Klassen 1 bis 9. 
+
+}%fbox
+
+}%parbox
+
+\vspace{5mm}
+
+Für ${schueler.weiblich?string("ihre", "seine")} Leistungen erhält ${schueler.vorname} das folgende Zeugnis:
+
+\vspace{5mm}
+
+\begin{spacing}{1.4}
+
+%-----------------------
+% MARKS
+%-----------------------
+
+<#list schueler.fachzeugnisse as fachzeugnis>
+
+${fachzeugnis.ueberschrift} \tab${fachzeugnis.felder[0].kurznote} (${fachzeugnis.felder[0].langnote})
+
+</#list>
+
+\end{spacing}
+
+%-----------------------
+% SIGNATURES
+%-----------------------
+
+\vspace{1cm}
+
+\hrule
+
+\vspace{0.3cm}
+
+Bemerkung: Das Zeugnis ist dem Hauptschulabschluss gleichwertig.
+		
+\vspace*{\fill}	
+		
+${schule.ort}, den ${datum}
+	
+\vspace{0.5cm}
+	
+\setlength{\tabcolsep}{0pt}
+	
+\begin{tabular}{p{7cm} p{1.4cm} p{7cm}}
+	
+\hrulefill & & \hrulefill\\
+		
+Für die Klassenbetreuung & & Für die Schulleitung 
+		
+\end{tabular}
+	
+\pagebreak
+
+</#list>
+
+\end{document}
