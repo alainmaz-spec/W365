@@ -3,7 +3,7 @@
 
   // Beispieldaten an sys.inputs.ifile übergeben, damit die Layouts in der
   // Vorschau dieselbe Zeile benutzen wie in der Cloud:
-  //   #let data = json(sys.inputs.ifile)
+  //   #let data = json(sys.inputs.at("ifile", default: "beispieldaten.json"))
   // Der Pfad wird von json() relativ zur .typ-Datei aufgelöst, die Datei muss
   // also neben dem Layout liegen. Für andere Testdaten hier umstellen.
   "tinymist.typstExtraArgs": ["--input", "ifile=beispieldaten.json"],
